@@ -1,0 +1,88 @@
+.add-task {
+    display: flex;
+    margin: 100px auto;
+    flex-direction: column;
+    gap: 20px;
+    width: 400px;
+    padding: 30px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.heading {
+    text-align: center;
+    color: rgba(0, 0, 0, 0.856);
+}
+
+.input-part {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+span {
+    font-size: large;
+}
+
+.input {
+    border: none;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 0 5px;
+    font-size: medium;
+}
+
+.title {
+    height: 40px;
+
+}
+
+.text {
+    height: 100px;
+}
+
+.btn {
+    height: 35px;
+    background-color: rgba(0, 0, 0, 0.856);
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.container {
+    width: 100%;
+    padding: 8px;
+}
+
+.container >table{
+    width: 98%;
+    background-color: aliceblue;
+}
+
+th{
+    font-weight: bold;
+    font-size: x-large;
+    padding: 7px;
+}
+
+td{
+    padding: 5px;
+    font-size: large;
+}
+
+.opt{
+    display: flex;
+    justify-content: space-around;
+}
+.checkbox{
+    padding: auto;
+    text-align: center;
+}
+
+.del-all{
+    margin: 8px;
+}
